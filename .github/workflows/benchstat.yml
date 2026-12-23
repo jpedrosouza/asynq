@@ -1,5 +1,5 @@
 # This workflow runs benchmarks against the current branch,
-# compares them to benchmarks against master,
+# compares them to benchmarks against main,
 # and uploads the results as an artifact.
 
 name: benchstat
@@ -42,7 +42,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          ref: master
+          ref: main
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
