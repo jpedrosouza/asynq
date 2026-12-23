@@ -167,7 +167,7 @@ func TestDequeueTaskSkipsRateLimitedQueue(t *testing.T) {
 func TestTaskMetricsAreRecordedWhenProcessingEnds(t *testing.T) {
 	r := setup(t)
 	defer r.Close()
-	now := time.Date(2026, 10, 31, 15, 4, 30, 0, time.UTC)
+	now := time.Now()
 	r.SetClock(timeutil.NewSimulatedClock(now))
 	ctx := context.Background()
 
